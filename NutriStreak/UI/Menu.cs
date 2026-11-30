@@ -105,7 +105,7 @@ public static class Menu
             Console.Clear();
 
             Console.WriteLine($"===== OLÁ, {usuario.Nome.ToUpper()} =====");
-            Console.WriteLine($"Pontos: {usuario.Pontos} | Sequência: {usuario.Sequencia} dia(s)\n");
+            Console.WriteLine($"Pontos: {usuario.Pontos} | Sequência: {usuario.Sequencia} dia(s)🔥\n");
 
             Console.WriteLine("1 - CHECK-IN DE HOJE");
             Console.WriteLine("2 - GERENCIAR PRATOS");

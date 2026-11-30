@@ -6,7 +6,7 @@ public class CheckIn
 {
     public int Id { get; set; } 
     public int UsuarioId { get; set; } 
-    public Usuario Usuario { get; set; } = null;
+    public Usuario Usuario { get; set; } = null!;
     public DateTime DataCheckIn { get; set; }
     public bool Agua { get; set; }
     public bool FrutasVerduras { get; set;} 
